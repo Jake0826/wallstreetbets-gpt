@@ -1,0 +1,35 @@
+# Data
+tokenizer_text_file: './data/reddit_wsb.csv'
+tokenizer_max_chars: 2000000
+vocab_size: 5000
+
+# Architecture
+context_length: 256
+d_model: 512
+num_heads: 8
+num_layers: 8
+
+# MOE - For smaller model use FFN
+# num_experts: 2
+# top_k_moe: 1
+
+# Regularization
+dropout: 0.1
+eps: 1.0e-08
+
+# Training
+batch_size: 32
+stride: 128
+learning_rate: 1.0e-4
+weight_decay: 0.1
+betas: [0.9, 0.95]
+max_grad_norm: 1.0
+num_epochs: 2
+eval_freq: 100
+eval_iter: 100
+save_path: 'checkpoints'
+
+# Inference
+max_new_tokens: 256
+top_k_sample: 50
+temperature: 0.8

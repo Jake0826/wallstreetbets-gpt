@@ -1,0 +1,7 @@
+torch==2.9.1
+numpy==2.3.5
+pandas==2.3.3
+pyyaml==6.0.3
+tqdm==4.67.1
+matplotlib==3.10.8
+ipykernel

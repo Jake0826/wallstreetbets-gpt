@@ -1,0 +1,18 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Data (download from Kaggle; see README)
+data/
+
+# Model weights and outputs
+checkpoints/
+*.pt
+loss-plot.pdf
+
+# Generated outputs (raw samples contain unfiltered Reddit language)
+samples.md
+loss_history.json
