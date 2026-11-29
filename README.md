@@ -3,6 +3,8 @@
 A GPT-style language model I built from scratch in PyTorch and trained on r/wallstreetbets
 posts. I wrote every core component by hand (the tokenizer, attention, positional encoding,
 normalization, mixture-of-experts layer, and training loop) instead of using library versions.
+No pretrained weights: the model starts from random initialization and learns only from the
+subreddit's posts.
 
 ## What I built
 
